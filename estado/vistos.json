@@ -1593,15 +1593,15 @@
 },
 "https://www.promodescuentos.com/ofertas/laptop-asus-vivo-8-ram-ddr5-256gb-almacenamiento-1214007": {
 "visto": "2026-11-27T09:47:51.949603-06:00",
-"alertado": false
+"alertado": true
 },
 "https://www.promodescuentos.com/ofertas/laptop-asus-vivo-15-1214002": {
 "visto": "2026-11-27T09:47:51.949603-06:00",
-"alertado": false
+"alertado": true
 },
 "https://www.promodescuentos.com/ofertas/laptop-snapdragon-oled-teclado-espanol-1213999": {
 "visto": "2026-11-27T09:47:51.949603-06:00",
-"alertado": false
+"alertado": true
 },
 "https://www.promodescuentos.com/ofertas/amazon-asus-rog-strix-b550-f-gaming-wifi-ii-amd-am4-atx-tarjeta-madre-gaming-1214352": {
 "visto": "2026-11-27T17:47:05.939837-06:00",
@@ -1653,7 +1653,7 @@
 },
 "https://www.promodescuentos.com/ofertas/macbook-pro-14-m5-15-16gb-1tb-1214379": {
 "visto": "2026-11-27T23:05:36.239060-06:00",
-"alertado": false
+"alertado": true
 },
 "https://www.promodescuentos.com/ofertas/amazon-xiaomi-curved-gaming-monitor-g34wqi-2026-34-bbva-1214370": {
 "visto": "2026-11-27T23:05:36.239060-06:00",
@@ -1661,7 +1661,7 @@
 },
 "https://www.promodescuentos.com/ofertas/asus-tuf-gaming-a16-laptop-gamingryzen-7-serie-1214481": {
 "visto": "2026-11-28T08:22:58.165278-06:00",
-"alertado": false
+"alertado": true
 },
 "https://www.promodescuentos.com/ofertas/laptop-asus-vivobook-go-15-15-pulgadas-amd-ryzen-5-8-gb-ram-512-gb-ssd-1214501": {
 "visto": "2026-11-28T08:22:58.165278-06:00",
@@ -1669,6 +1669,26 @@
 },
 "https://www.promodescuentos.com/ofertas/mercado-libre-laptop-gamer-msi-cyborg-15-1214466": {
 "visto": "2026-11-28T08:22:58.165278-06:00",
+"alertado": true
+},
+"https://www.promodescuentos.com/ofertas/lg-lg-ultragear-evo-gx9-45-el-primer-monitor-gaming-oled-45-con-resolucion-5k2k-y-escalado-por-ia-del-mundo-1214626": {
+"visto": "2026-11-28T15:48:59.425749-06:00",
+"alertado": false
+},
+"https://www.promodescuentos.com/ofertas/laptop-intel-core-ultra-5-touch-monitor-portatil-en-amazon-1214623": {
+"visto": "2026-11-28T15:48:59.425749-06:00",
+"alertado": false
+},
+"https://www.promodescuentos.com/ofertas/aliexpress-cargador-ugreen-200w-1214610": {
+"visto": "2026-11-28T15:48:59.425749-06:00",
+"alertado": false
+},
+"https://www.promodescuentos.com/ofertas/tapete-yoga-eva-foamy-premium-antiderrapante-y-porta-tapete-1214609": {
+"visto": "2026-11-28T15:48:59.425749-06:00",
+"alertado": false
+},
+"https://www.promodescuentos.com/ofertas/amazon-mxdell-15-laptop-amd-ryzen-7-7730u-16gb-1tb-ssd-radeon-graphics-156-fhd-win11plata-1214542": {
+"visto": "2026-11-28T15:48:59.425749-06:00",
 "alertado": false
 }
 }
