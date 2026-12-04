@@ -1,87 +1,17 @@
 {
- "https://www.promodescuentos.com/ofertas/macbook-pro-14-m6-32gb-1215645": {
-  "id": "https://www.promodescuentos.com/ofertas/macbook-pro-14-m6-32gb-1215645",
-  "titulo": "Amazon: Macbook Pro 14” M6 32GB Negro Espacial",
-  "link": "https://www.promodescuentos.com/ofertas/macbook-pro-14-m6-32gb-1215645",
-  "tienda": "Amazon",
-  "precio": "$44,999",
-  "temp": 322,
-  "publicada": "2026-12-02T00:09:25-06:00",
-  "categoria": "Laptop",
-  "emoji": "💻",
-  "prioridad": "normal",
-  "vencida": true,
-  "revisada": "2026-12-02T04:11:54.670610-06:00"
- },
- "https://www.promodescuentos.com/ofertas/tarjeta-de-video-nvidia-geforce-rtx-5050-gigabyte-gaming-oc-8g-8gb-gddr6-2-x-hdmi-2-displayport-3-ventiladores-pci-express-50-1215618": {
-  "id": "https://www.promodescuentos.com/ofertas/tarjeta-de-video-nvidia-geforce-rtx-5050-gigabyte-gaming-oc-8g-8gb-gddr6-2-x-hdmi-2-displayport-3-ventiladores-pci-express-50-1215618",
-  "titulo": "PCEL: Tarjeta de Video NVIDIA GeForce RTX 5050 GIGABYTE Gaming OC 8G, 8GB GDDR6, 2 x HDMI, 2 DisplayPort, 3 Ventiladores, PCI Express 5.0.",
-  "link": "https://www.promodescuentos.com/ofertas/tarjeta-de-video-nvidia-geforce-rtx-5050-gigabyte-gaming-oc-8g-8gb-gddr6-2-x-hdmi-2-displayport-3-ventiladores-pci-express-50-1215618",
-  "tienda": "PCEL",
-  "precio": "$5,749",
-  "temp": 162,
-  "publicada": "2026-12-01T21:52:19-06:00",
-  "categoria": "Tarjeta gráfica NVIDIA",
-  "emoji": "🎮",
-  "prioridad": "alta",
-  "vencida": true,
-  "revisada": "2026-12-02T04:11:54.670610-06:00"
- },
- "https://www.promodescuentos.com/cupones/10-en-laptops-con-procesador-intel-y-windows-11-1215485": {
-  "id": "https://www.promodescuentos.com/cupones/10-en-laptops-con-procesador-intel-y-windows-11-1215485",
-  "titulo": "Amazon: 10% en Laptops con Procesador intel y Windows 11 | con BBVA",
-  "link": "https://www.promodescuentos.com/cupones/10-en-laptops-con-procesador-intel-y-windows-11-1215485",
-  "tienda": "Amazon",
-  "precio": "",
-  "temp": 251,
-  "publicada": "2026-12-01T21:38:52-06:00",
-  "categoria": "Laptop",
-  "emoji": "💻",
-  "prioridad": "normal",
-  "vencida": true,
-  "revisada": "2026-12-03T06:44:15.011873-06:00"
- },
- "https://www.promodescuentos.com/ofertas/office-depot-msi-cyborg-ryzen-7-rtx-5050-1215611": {
-  "id": "https://www.promodescuentos.com/ofertas/office-depot-msi-cyborg-ryzen-7-rtx-5050-1215611",
-  "titulo": "Office Depot: Laptop MSI Cyborg Ryzen 7 RTX 5050 | $17,819 siendo primera compra con BIENVENIDO",
-  "link": "https://www.promodescuentos.com/ofertas/office-depot-msi-cyborg-ryzen-7-rtx-5050-1215611",
-  "tienda": "Office Depot",
-  "precio": "$19,799",
-  "temp": 710,
-  "publicada": "2026-12-01T21:24:47-06:00",
-  "categoria": "Laptop",
-  "emoji": "💻",
-  "prioridad": "normal",
-  "vencida": false,
-  "revisada": "2026-12-03T06:44:15.011873-06:00"
- },
- "https://www.promodescuentos.com/ofertas/laptop-gamer-alienware-1215461": {
-  "id": "https://www.promodescuentos.com/ofertas/laptop-gamer-alienware-1215461",
-  "titulo": "Mercado Libre: Laptop gamer alienware",
-  "link": "https://www.promodescuentos.com/ofertas/laptop-gamer-alienware-1215461",
-  "tienda": "Mercado Libre",
-  "precio": "$18,732",
-  "temp": 383,
-  "publicada": "2026-12-01T11:10:40-06:00",
-  "categoria": "Laptop",
-  "emoji": "💻",
-  "prioridad": "normal",
-  "vencida": false,
-  "revisada": "2026-12-03T06:44:15.011873-06:00"
- },
  "https://www.promodescuentos.com/ofertas/macbook-pro-oled-16-48gb-ram-1215950": {
   "id": "https://www.promodescuentos.com/ofertas/macbook-pro-oled-16-48gb-ram-1215950",
   "titulo": "Macbook Pro Oled 16\" 48Gb ram",
   "link": "https://www.promodescuentos.com/ofertas/macbook-pro-oled-16-48gb-ram-1215950",
   "tienda": "Amazon",
   "precio": "$100,029",
-  "temp": 490,
+  "temp": 145,
   "publicada": "2026-12-03T04:35:47-06:00",
   "categoria": "Laptop",
   "emoji": "💻",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-03T06:44:15.011873-06:00"
+  "revisada": "2026-12-04T02:12:29.653778-06:00"
  },
  "https://www.promodescuentos.com/ofertas/aliexpress-procesador-amd-ryzen-7-7800x3d-8-nucleos-96mb-cache-l3-socket-am5-version-oem-con-cupon-1215903": {
   "id": "https://www.promodescuentos.com/ofertas/aliexpress-procesador-amd-ryzen-7-7800x3d-8-nucleos-96mb-cache-l3-socket-am5-version-oem-con-cupon-1215903",
@@ -89,13 +19,13 @@
   "link": "https://www.promodescuentos.com/ofertas/aliexpress-procesador-amd-ryzen-7-7800x3d-8-nucleos-96mb-cache-l3-socket-am5-version-oem-con-cupon-1215903",
   "tienda": "AliExpress",
   "precio": "$4,994",
-  "temp": 570,
+  "temp": 744,
   "publicada": "2026-12-02T22:59:17-06:00",
   "categoria": "Procesador Ryzen",
   "emoji": "⚙️",
   "prioridad": "baja",
   "vencida": false,
-  "revisada": "2026-12-03T06:44:15.011873-06:00"
+  "revisada": "2026-12-04T02:12:29.653778-06:00"
  },
  "https://www.promodescuentos.com/ofertas/lenovo-thinkpad-t470s-core-i7-6600u-8gb-ram-256gb-ssd-win11-reacondicionado-1215720": {
   "id": "https://www.promodescuentos.com/ofertas/lenovo-thinkpad-t470s-core-i7-6600u-8gb-ram-256gb-ssd-win11-reacondicionado-1215720",
@@ -103,13 +33,13 @@
   "link": "https://www.promodescuentos.com/ofertas/lenovo-thinkpad-t470s-core-i7-6600u-8gb-ram-256gb-ssd-win11-reacondicionado-1215720",
   "tienda": "Mercado Libre",
   "precio": "$4,934",
-  "temp": 383,
+  "temp": 384,
   "publicada": "2026-12-02T09:44:51-06:00",
   "categoria": "Laptop",
   "emoji": "💻",
   "prioridad": "normal",
-  "vencida": false,
-  "revisada": "2026-12-03T06:44:15.011873-06:00"
+  "vencida": true,
+  "revisada": "2026-12-04T02:12:29.653778-06:00"
  },
  "https://www.promodescuentos.com/ofertas/ryzen-5-5600x-mas-barato-que-buen-fin-black-friday-y-cybermonday-1215804": {
   "id": "https://www.promodescuentos.com/ofertas/ryzen-5-5600x-mas-barato-que-buen-fin-black-friday-y-cybermonday-1215804",
@@ -117,13 +47,13 @@
   "link": "https://www.promodescuentos.com/ofertas/ryzen-5-5600x-mas-barato-que-buen-fin-black-friday-y-cybermonday-1215804",
   "tienda": "Amazon",
   "precio": "$2,399",
-  "temp": 219,
+  "temp": 305,
   "publicada": "2026-12-02T14:11:49-06:00",
   "categoria": "Procesador Ryzen",
   "emoji": "⚙️",
   "prioridad": "baja",
   "vencida": false,
-  "revisada": "2026-12-03T06:44:15.011873-06:00"
+  "revisada": "2026-12-04T02:12:29.653778-06:00"
  },
  "https://www.promodescuentos.com/ofertas/amd-ryzen-7-9800x3d-procesador-1215695": {
   "id": "https://www.promodescuentos.com/ofertas/amd-ryzen-7-9800x3d-procesador-1215695",
@@ -131,13 +61,13 @@
   "link": "https://www.promodescuentos.com/ofertas/amd-ryzen-7-9800x3d-procesador-1215695",
   "tienda": "AliExpress",
   "precio": "$7,101",
-  "temp": 219,
+  "temp": 305,
   "publicada": "2026-12-02T08:10:18-06:00",
   "categoria": "Procesador Ryzen",
   "emoji": "⚙️",
   "prioridad": "baja",
   "vencida": false,
-  "revisada": "2026-12-03T06:44:15.011873-06:00"
+  "revisada": "2026-12-04T02:12:29.653778-06:00"
  },
  "https://www.promodescuentos.com/ofertas/aliexpress-cargador-ugreen-nexode-de-65w-gan-con-3-puertos-1215690": {
   "id": "https://www.promodescuentos.com/ofertas/aliexpress-cargador-ugreen-nexode-de-65w-gan-con-3-puertos-1215690",
@@ -145,12 +75,12 @@
   "link": "https://www.promodescuentos.com/ofertas/aliexpress-cargador-ugreen-nexode-de-65w-gan-con-3-puertos-1215690",
   "tienda": "AliExpress",
   "precio": "$498",
-  "temp": 554,
+  "temp": 345,
   "publicada": "2026-12-02T07:53:21-06:00",
   "categoria": "UGREEN",
   "emoji": "🔌",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-03T06:44:15.011873-06:00"
+  "revisada": "2026-12-04T02:12:29.653778-06:00"
  }
 }
