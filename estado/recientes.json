@@ -5,27 +5,13 @@
   "link": "https://www.promodescuentos.com/ofertas/macbook-pro-oled-16-48gb-ram-1215950",
   "tienda": "Amazon",
   "precio": "$100,029",
-  "temp": 111,
+  "temp": 234,
   "publicada": "2026-12-03T04:35:47-06:00",
   "categoria": "Laptop",
   "emoji": "💻",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-04T17:58:49.848236-06:00"
- },
- "https://www.promodescuentos.com/ofertas/aliexpress-procesador-amd-ryzen-7-7800x3d-8-nucleos-96mb-cache-l3-socket-am5-version-oem-con-cupon-1215903": {
-  "id": "https://www.promodescuentos.com/ofertas/aliexpress-procesador-amd-ryzen-7-7800x3d-8-nucleos-96mb-cache-l3-socket-am5-version-oem-con-cupon-1215903",
-  "titulo": "AliExpress: Procesador AMD Ryzen 7 7800X3D (8 Núcleos, 96MB Caché L3, Socket AM5, Versión OEM) con cupón",
-  "link": "https://www.promodescuentos.com/ofertas/aliexpress-procesador-amd-ryzen-7-7800x3d-8-nucleos-96mb-cache-l3-socket-am5-version-oem-con-cupon-1215903",
-  "tienda": "AliExpress",
-  "precio": "$4,994",
-  "temp": 778,
-  "publicada": "2026-12-02T22:59:17-06:00",
-  "categoria": "Procesador Ryzen",
-  "emoji": "⚙️",
-  "prioridad": "baja",
-  "vencida": false,
-  "revisada": "2026-12-04T17:58:49.848236-06:00"
+  "revisada": "2026-12-04T23:54:56.586508-06:00"
  },
  "https://www.promodescuentos.com/ofertas/mercado-libre-laptop-dell-chromebook-3100-convertible-2-en-1-reacondicionada-pantalla-tactil-hd-de-116-pulgadas-con-bisagra-1216225": {
   "id": "https://www.promodescuentos.com/ofertas/mercado-libre-laptop-dell-chromebook-3100-convertible-2-en-1-reacondicionada-pantalla-tactil-hd-de-116-pulgadas-con-bisagra-1216225",
@@ -47,12 +33,26 @@
   "link": "https://www.promodescuentos.com/ofertas/keys4us-windows-10-o-windows-11-professional-activacion-por-internet-1216331",
   "tienda": "Keys4us",
   "precio": "$13",
-  "temp": 82,
+  "temp": 230,
   "publicada": "2026-12-04T17:27:23-06:00",
   "categoria": "Laptop",
   "emoji": "💻",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-04T17:58:49.848236-06:00"
+  "revisada": "2026-12-04T23:54:56.586508-06:00"
+ },
+ "https://www.promodescuentos.com/ofertas/apple-2026-macbook-pro-m6-32ram-1t-gb-1216363": {
+  "id": "https://www.promodescuentos.com/ofertas/apple-2026-macbook-pro-m6-32ram-1t-gb-1216363",
+  "titulo": "Amazon: pple 2026 MacBook Pro M6 | 32RAM | 1T GB.",
+  "link": "https://www.promodescuentos.com/ofertas/apple-2026-macbook-pro-m6-32ram-1t-gb-1216363",
+  "tienda": "Amazon",
+  "precio": "$44,999",
+  "temp": 392,
+  "publicada": "2026-12-04T21:38:58-06:00",
+  "categoria": "Laptop",
+  "emoji": "💻",
+  "prioridad": "normal",
+  "vencida": true,
+  "revisada": "2026-12-04T23:54:56.586508-06:00"
  }
 }
