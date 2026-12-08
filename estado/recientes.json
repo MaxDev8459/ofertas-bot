@@ -1,45 +1,17 @@
 {
- "https://www.promodescuentos.com/ofertas/costco-monitor-curvo-34-pulgadas-balamrush-165hz-1216699": {
-  "id": "https://www.promodescuentos.com/ofertas/costco-monitor-curvo-34-pulgadas-balamrush-165hz-1216699",
-  "titulo": "Costco: Monitor Curvo 34 Pulgadas Balamrush 165hz",
-  "link": "https://www.promodescuentos.com/ofertas/costco-monitor-curvo-34-pulgadas-balamrush-165hz-1216699",
-  "tienda": "Costco",
-  "precio": "$3,199",
-  "temp": 65,
-  "publicada": "2026-12-05T14:23:21-06:00",
-  "categoria": "Monitor",
-  "emoji": "🖥️",
-  "prioridad": "normal",
-  "vencida": false,
-  "revisada": "2026-12-07T05:49:13.619545-06:00"
- },
- "https://www.promodescuentos.com/ofertas/amazon-ugreen-nexode-air-65w-cargador-tipo-c-ultradelgado-con-3-puertos-1196344": {
-  "id": "https://www.promodescuentos.com/ofertas/amazon-ugreen-nexode-air-65w-cargador-tipo-c-ultradelgado-con-3-puertos-1196344",
-  "titulo": "AMAZON: Ugreen Nexode Air 65W Cargador Tipo C Ultradelgado con 3 Puertos",
-  "link": "https://www.promodescuentos.com/ofertas/amazon-ugreen-nexode-air-65w-cargador-tipo-c-ultradelgado-con-3-puertos-1196344",
-  "tienda": "Amazon",
-  "precio": "$596",
-  "temp": 189,
-  "publicada": "2026-12-05T09:42:40-06:00",
-  "categoria": "UGREEN",
-  "emoji": "🔌",
-  "prioridad": "normal",
-  "vencida": false,
-  "revisada": "2026-12-07T05:49:13.619545-06:00"
- },
  "https://www.promodescuentos.com/ofertas/laptop-hp-ryzen-7-16gb-de-ram-512-go-ssd-tienda-fisica-1216770": {
   "id": "https://www.promodescuentos.com/ofertas/laptop-hp-ryzen-7-16gb-de-ram-512-go-ssd-tienda-fisica-1216770",
   "titulo": "Laptop HP 15.6\" Ryzen 7, 16gb de RAM, 512 go SSD tienda física",
   "link": "https://www.promodescuentos.com/ofertas/laptop-hp-ryzen-7-16gb-de-ram-512-go-ssd-tienda-fisica-1216770",
   "tienda": "",
   "precio": "$10,390",
-  "temp": 205,
+  "temp": 253,
   "publicada": "2026-12-05T21:03:32-06:00",
   "categoria": "Laptop",
   "emoji": "💻",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-07T05:49:13.619545-06:00"
+  "revisada": "2026-12-07T18:51:32.153203-06:00"
  },
  "https://www.promodescuentos.com/ofertas/acemagic-rx16-ultra-x7-358h-arc-b390-24gb-ram-1tb-16ips-1216762": {
   "id": "https://www.promodescuentos.com/ofertas/acemagic-rx16-ultra-x7-358h-arc-b390-24gb-ram-1tb-16ips-1216762",
@@ -47,13 +19,13 @@
   "link": "https://www.promodescuentos.com/ofertas/acemagic-rx16-ultra-x7-358h-arc-b390-24gb-ram-1tb-16ips-1216762",
   "tienda": "",
   "precio": "$19,949",
-  "temp": 205,
+  "temp": 253,
   "publicada": "2026-12-05T19:41:42-06:00",
   "categoria": "Laptop",
   "emoji": "💻",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-07T05:49:13.619545-06:00"
+  "revisada": "2026-12-07T18:51:32.153203-06:00"
  },
  "https://www.promodescuentos.com/ofertas/laptop-dell-i7-15-pulgadas-16gb-1tb-ssd-descuento-costco-2000-bonificacion-amex-1216748": {
   "id": "https://www.promodescuentos.com/ofertas/laptop-dell-i7-15-pulgadas-16gb-1tb-ssd-descuento-costco-2000-bonificacion-amex-1216748",
@@ -61,13 +33,13 @@
   "link": "https://www.promodescuentos.com/ofertas/laptop-dell-i7-15-pulgadas-16gb-1tb-ssd-descuento-costco-2000-bonificacion-amex-1216748",
   "tienda": "Costco",
   "precio": "$15,499",
-  "temp": 150,
+  "temp": 253,
   "publicada": "2026-12-05T20:54:23-06:00",
   "categoria": "Laptop",
   "emoji": "💻",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-07T05:49:13.619545-06:00"
+  "revisada": "2026-12-07T18:51:32.153203-06:00"
  },
  "https://www.promodescuentos.com/ofertas/lincstation-n1-nas-intel-n5105-16gb-ram-bahias-para-4x-m2-nvme-2x-sata-25gbe-con-licencia-unraid-starter-incluida-amazon-mexico-1216749": {
   "id": "https://www.promodescuentos.com/ofertas/lincstation-n1-nas-intel-n5105-16gb-ram-bahias-para-4x-m2-nvme-2x-sata-25gbe-con-licencia-unraid-starter-incluida-amazon-mexico-1216749",
@@ -89,13 +61,13 @@
   "link": "https://www.promodescuentos.com/ofertas/generador-a-gasolina-portatil-predator-18-hp-110v220v-p11000-1216729",
   "tienda": "Walmart",
   "precio": "$16,995",
-  "temp": 274,
+  "temp": 164,
   "publicada": "2026-12-05T19:06:07-06:00",
   "categoria": "Laptop",
   "emoji": "💻",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-07T05:49:13.619545-06:00"
+  "revisada": "2026-12-07T18:51:32.153203-06:00"
  },
  "https://www.promodescuentos.com/ofertas/monitor-gamer-27-pulgadas-qhd-500hz-odyssey-g6-g60sf-1216867": {
   "id": "https://www.promodescuentos.com/ofertas/monitor-gamer-27-pulgadas-qhd-500hz-odyssey-g6-g60sf-1216867",
@@ -103,13 +75,13 @@
   "link": "https://www.promodescuentos.com/ofertas/monitor-gamer-27-pulgadas-qhd-500hz-odyssey-g6-g60sf-1216867",
   "tienda": "Samsung Store",
   "precio": "$12,836",
-  "temp": 65,
+  "temp": 208,
   "publicada": "2026-12-06T12:54:06-06:00",
   "categoria": "Monitor",
   "emoji": "🖥️",
   "prioridad": "normal",
-  "vencida": false,
-  "revisada": "2026-12-07T05:49:13.619545-06:00"
+  "vencida": true,
+  "revisada": "2026-12-07T18:51:32.153203-06:00"
  },
  "https://www.promodescuentos.com/ofertas/laptop-asus-vivobook-s16-16-amd-ryzen-9-16-gb-ram-512-ssd-en-tienda-fisica-coppel-1216822": {
   "id": "https://www.promodescuentos.com/ofertas/laptop-asus-vivobook-s16-16-amd-ryzen-9-16-gb-ram-512-ssd-en-tienda-fisica-coppel-1216822",
@@ -117,13 +89,13 @@
   "link": "https://www.promodescuentos.com/ofertas/laptop-asus-vivobook-s16-16-amd-ryzen-9-16-gb-ram-512-ssd-en-tienda-fisica-coppel-1216822",
   "tienda": "Coppel",
   "precio": "$18,799",
-  "temp": 215,
+  "temp": 229,
   "publicada": "2026-12-06T14:31:27-06:00",
   "categoria": "Laptop",
   "emoji": "💻",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-07T05:49:13.619545-06:00"
+  "revisada": "2026-12-07T18:51:32.153203-06:00"
  },
  "https://www.promodescuentos.com/ofertas/amazon-ugreen-11-en-1-usb-4-docking-station-revodok-pro-pantalla-dualhdmi-y-usb4-hasta-4k-a-120-hz-1216968": {
   "id": "https://www.promodescuentos.com/ofertas/amazon-ugreen-11-en-1-usb-4-docking-station-revodok-pro-pantalla-dualhdmi-y-usb4-hasta-4k-a-120-hz-1216968",
@@ -131,13 +103,13 @@
   "link": "https://www.promodescuentos.com/ofertas/amazon-ugreen-11-en-1-usb-4-docking-station-revodok-pro-pantalla-dualhdmi-y-usb4-hasta-4k-a-120-hz-1216968",
   "tienda": "Amazon",
   "precio": "$2,499",
-  "temp": 151,
+  "temp": 137,
   "publicada": "2026-12-07T03:15:24-06:00",
   "categoria": "UGREEN",
   "emoji": "🔌",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-07T05:49:13.619545-06:00"
+  "revisada": "2026-12-07T18:51:32.153203-06:00"
  },
  "https://www.promodescuentos.com/ofertas/office-depot-apple-macbook-air-chip-m5-16gb-ram-512gb-ssd-136-pulgadas-plata-1216966": {
   "id": "https://www.promodescuentos.com/ofertas/office-depot-apple-macbook-air-chip-m5-16gb-ram-512gb-ssd-136-pulgadas-plata-1216966",
@@ -145,13 +117,13 @@
   "link": "https://www.promodescuentos.com/ofertas/office-depot-apple-macbook-air-chip-m5-16gb-ram-512gb-ssd-136-pulgadas-plata-1216966",
   "tienda": "Office Depot",
   "precio": "$24,999",
-  "temp": 205,
+  "temp": 253,
   "publicada": "2026-12-07T01:35:59-06:00",
   "categoria": "Laptop",
   "emoji": "💻",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-07T05:49:13.619545-06:00"
+  "revisada": "2026-12-07T18:51:32.153203-06:00"
  },
  "https://www.promodescuentos.com/ofertas/walmart-monitor-quory-22-fhd-led-100-hz-hdmi-1216940": {
   "id": "https://www.promodescuentos.com/ofertas/walmart-monitor-quory-22-fhd-led-100-hz-hdmi-1216940",
@@ -159,12 +131,54 @@
   "link": "https://www.promodescuentos.com/ofertas/walmart-monitor-quory-22-fhd-led-100-hz-hdmi-1216940",
   "tienda": "Walmart",
   "precio": "$1,729",
-  "temp": 526,
+  "temp": 530,
   "publicada": "2026-12-06T21:47:37-06:00",
   "categoria": "Monitor",
   "emoji": "🖥️",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-07T05:49:13.619545-06:00"
+  "revisada": "2026-12-07T18:51:32.153203-06:00"
+ },
+ "https://www.promodescuentos.com/ofertas/ssd-1tb-nvme4-a-mil-pesitos-1217104": {
+  "id": "https://www.promodescuentos.com/ofertas/ssd-1tb-nvme4-a-mil-pesitos-1217104",
+  "titulo": "Amazon: Ssd 1tb nvme4 a mil pesitos",
+  "link": "https://www.promodescuentos.com/ofertas/ssd-1tb-nvme4-a-mil-pesitos-1217104",
+  "tienda": "Amazon",
+  "precio": "$1,272",
+  "temp": 176,
+  "publicada": "2026-12-07T16:43:07-06:00",
+  "categoria": "SSD",
+  "emoji": "💾",
+  "prioridad": "normal",
+  "vencida": true,
+  "revisada": "2026-12-07T18:51:32.153203-06:00"
+ },
+ "https://www.promodescuentos.com/ofertas/amazon-lg-monitor-27ms500-b-ips-full-hd-1920-x-1080-27-refresh-rate-100-hz-1217044": {
+  "id": "https://www.promodescuentos.com/ofertas/amazon-lg-monitor-27ms500-b-ips-full-hd-1920-x-1080-27-refresh-rate-100-hz-1217044",
+  "titulo": "AMAZON: LG Monitor 27MS500-B IPS Full HD (1920 x 1080) 27\" Refresh Rate 100 Hz",
+  "link": "https://www.promodescuentos.com/ofertas/amazon-lg-monitor-27ms500-b-ips-full-hd-1920-x-1080-27-refresh-rate-100-hz-1217044",
+  "tienda": "Amazon",
+  "precio": "$1,989",
+  "temp": 292,
+  "publicada": "2026-12-07T11:25:21-06:00",
+  "categoria": "Monitor",
+  "emoji": "🖥️",
+  "prioridad": "normal",
+  "vencida": false,
+  "revisada": "2026-12-07T18:51:32.153203-06:00"
+ },
+ "https://www.promodescuentos.com/ofertas/amazon-ugreen-nexode-100w-cargador-usb-tipo-c-gan-con-4-puertos-1203307": {
+  "id": "https://www.promodescuentos.com/ofertas/amazon-ugreen-nexode-100w-cargador-usb-tipo-c-gan-con-4-puertos-1203307",
+  "titulo": "Amazon: UGREEN Nexode 100W Cargador USB Tipo C GAN con 4 Puertos",
+  "link": "https://www.promodescuentos.com/ofertas/amazon-ugreen-nexode-100w-cargador-usb-tipo-c-gan-con-4-puertos-1203307",
+  "tienda": "Amazon",
+  "precio": "$587",
+  "temp": 961,
+  "publicada": "2026-12-07T07:43:55-06:00",
+  "categoria": "UGREEN",
+  "emoji": "🔌",
+  "prioridad": "normal",
+  "vencida": false,
+  "revisada": "2026-12-07T18:51:32.153203-06:00"
  }
 }
