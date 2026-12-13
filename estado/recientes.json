@@ -1,46 +1,4 @@
 {
- "https://www.promodescuentos.com/ofertas/laptop-acer-travel-1217751": {
-  "id": "https://www.promodescuentos.com/ofertas/laptop-acer-travel-1217751",
-  "titulo": "Amazon: Acer TravelMate Laptop Intel Core i3 12.ª generación, 8 GB/512 GB",
-  "link": "https://www.promodescuentos.com/ofertas/laptop-acer-travel-1217751?utm_source=rss&utm_medium=rss&utm_campaign=group-laptops&utm_content=laptop-acer-travel-1217751",
-  "tienda": "Amazon",
-  "precio": "$7,499",
-  "temp": 74,
-  "publicada": "2026-12-10T07:52:12-06:00",
-  "categoria": "Laptop",
-  "emoji": "💻",
-  "prioridad": "normal",
-  "vencida": true,
-  "revisada": "2026-12-12T04:38:18.395781-06:00"
- },
- "https://www.promodescuentos.com/ofertas/intel-ssd-660p-series-10tb-m2-1217788": {
-  "id": "https://www.promodescuentos.com/ofertas/intel-ssd-660p-series-10tb-m2-1217788",
-  "titulo": "Amazon: Intel SSD 660p Series (1.0TB M.2 80mm PCIe 3.0 x 4 3D2 QLC) 2 2281\" (978350)",
-  "link": "https://www.promodescuentos.com/ofertas/intel-ssd-660p-series-10tb-m2-1217788?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=intel-ssd-660p-series-10tb-m2-1217788",
-  "tienda": "Amazon",
-  "precio": "$1,974",
-  "temp": 865,
-  "publicada": "2026-12-10T09:04:38-06:00",
-  "categoria": "SSD",
-  "emoji": "💾",
-  "prioridad": "normal",
-  "vencida": false,
-  "revisada": "2026-12-12T04:38:18.395781-06:00"
- },
- "https://www.promodescuentos.com/ofertas/samsung-odyssey-g9-g91f-dqhd-de-49-1217848": {
-  "id": "https://www.promodescuentos.com/ofertas/samsung-odyssey-g9-g91f-dqhd-de-49-1217848",
-  "titulo": "Monitor para juegos Odyssey G9 G91F DQHD de 49\" y 144 Hz",
-  "link": "https://www.promodescuentos.com/ofertas/samsung-odyssey-g9-g91f-dqhd-de-49-1217848?utm_source=rss&utm_medium=rss&utm_campaign=group-monitores&utm_content=samsung-odyssey-g9-g91f-dqhd-de-49-1217848",
-  "tienda": "Samsung Store",
-  "precio": "$11,862",
-  "temp": 466,
-  "publicada": "2026-12-10T11:01:51-06:00",
-  "categoria": "Monitor",
-  "emoji": "🖥️",
-  "prioridad": "normal",
-  "vencida": true,
-  "revisada": "2026-12-10T21:39:42.832483-06:00"
- },
  "https://www.promodescuentos.com/ofertas/memoria-ram-corsair-vengeance-ddr4-32gb-216-1218027": {
   "id": "https://www.promodescuentos.com/ofertas/memoria-ram-corsair-vengeance-ddr4-32gb-216-1218027",
   "titulo": "Amazon: Memoria RAM Corsair Vengeance DDR4 32GB 2*16",
@@ -89,13 +47,13 @@
   "link": "https://www.promodescuentos.com/ofertas/sennheiser-momentum-5-negro-y-blanco-1218331?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sennheiser-momentum-5-negro-y-blanco-1218331",
   "tienda": "Liverpool",
   "precio": "$6,299",
-  "temp": 21,
+  "temp": 105,
   "publicada": "2026-12-12T00:41:50-06:00",
   "categoria": "Laptop",
   "emoji": "💻",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-12T04:38:18.395781-06:00"
+  "revisada": "2026-12-12T20:25:50.127042-06:00"
  },
  "https://www.promodescuentos.com/ofertas/laptop-gamer-lx15pro-amd-ryzen-7-7730u-8c16t-45ghz-16gb-ram-512gb-nvme-ssd-win-11-pro-laptops-teclado-en-espanol-1218243": {
   "id": "https://www.promodescuentos.com/ofertas/laptop-gamer-lx15pro-amd-ryzen-7-7730u-8c16t-45ghz-16gb-ram-512gb-nvme-ssd-win-11-pro-laptops-teclado-en-espanol-1218243",
@@ -103,13 +61,13 @@
   "link": "https://www.promodescuentos.com/ofertas/laptop-gamer-lx15pro-amd-ryzen-7-7730u-8c16t-45ghz-16gb-ram-512gb-nvme-ssd-win-11-pro-laptops-teclado-en-espanol-1218243?utm_source=rss&utm_medium=rss&utm_campaign=group-laptops&utm_content=laptop-gamer-lx15pro-amd-ryzen-7-7730u-8c16t-45ghz-16gb-ram-512gb-nvme-ssd-win-11-pro-laptops-teclado-en-espanol-1218243",
   "tienda": "Amazon",
   "precio": "$12,000",
-  "temp": 179,
+  "temp": 41,
   "publicada": "2026-12-11T16:27:16-06:00",
   "categoria": "Laptop",
   "emoji": "💻",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-12T04:38:18.395781-06:00"
+  "revisada": "2026-12-12T20:25:50.127042-06:00"
  },
  "https://www.promodescuentos.com/ofertas/walmartlaptop-lenovo-ideapad-slim-3i-intel-core-i5-13th-16gb-ram-256gb-ssd-gris-1218205": {
   "id": "https://www.promodescuentos.com/ofertas/walmartlaptop-lenovo-ideapad-slim-3i-intel-core-i5-13th-16gb-ram-256gb-ssd-gris-1218205",
@@ -117,13 +75,13 @@
   "link": "https://www.promodescuentos.com/ofertas/walmartlaptop-lenovo-ideapad-slim-3i-intel-core-i5-13th-16gb-ram-256gb-ssd-gris-1218205?utm_source=rss&utm_medium=rss&utm_campaign=group-laptops&utm_content=walmartlaptop-lenovo-ideapad-slim-3i-intel-core-i5-13th-16gb-ram-256gb-ssd-gris-1218205",
   "tienda": "Walmart",
   "precio": "$9,899",
-  "temp": 815,
+  "temp": 816,
   "publicada": "2026-12-11T14:51:20-06:00",
   "categoria": "Laptop",
   "emoji": "💻",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-12T04:38:18.395781-06:00"
+  "revisada": "2026-12-12T20:25:50.127042-06:00"
  },
  "https://www.promodescuentos.com/ofertas/aliexpress-1218202": {
   "id": "https://www.promodescuentos.com/ofertas/aliexpress-1218202",
@@ -136,7 +94,77 @@
   "categoria": "SSD",
   "emoji": "💾",
   "prioridad": "normal",
+  "vencida": true,
+  "revisada": "2026-12-12T20:25:50.127042-06:00"
+ },
+ "https://www.promodescuentos.com/ofertas/laptop-gamer-asus-16-costco-puerto-vallarta-1218540": {
+  "id": "https://www.promodescuentos.com/ofertas/laptop-gamer-asus-16-costco-puerto-vallarta-1218540",
+  "titulo": "Laptop gamer asus 16 costco puerto vallarta",
+  "link": "https://www.promodescuentos.com/ofertas/laptop-gamer-asus-16-costco-puerto-vallarta-1218540?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=laptop-gamer-asus-16-costco-puerto-vallarta-1218540",
+  "tienda": "Costco",
+  "precio": "$21,999",
+  "temp": 165,
+  "publicada": "2026-12-12T18:15:01-06:00",
+  "categoria": "Laptop",
+  "emoji": "💻",
+  "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-12T04:38:18.395781-06:00"
+  "revisada": "2026-12-12T20:25:50.127042-06:00"
+ },
+ "https://www.promodescuentos.com/ofertas/laptop-hp-victus-costco-puerto-vallarta-1218516": {
+  "id": "https://www.promodescuentos.com/ofertas/laptop-hp-victus-costco-puerto-vallarta-1218516",
+  "titulo": "Laptop hp victus costco puerto vallarta",
+  "link": "https://www.promodescuentos.com/ofertas/laptop-hp-victus-costco-puerto-vallarta-1218516?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=laptop-hp-victus-costco-puerto-vallarta-1218516",
+  "tienda": "Costco",
+  "precio": "$13,499",
+  "temp": 41,
+  "publicada": "2026-12-12T18:01:24-06:00",
+  "categoria": "Laptop",
+  "emoji": "💻",
+  "prioridad": "normal",
+  "vencida": false,
+  "revisada": "2026-12-12T20:25:50.127042-06:00"
+ },
+ "https://www.promodescuentos.com/ofertas/monitor-gamer-oled-540-720-hz-1218532": {
+  "id": "https://www.promodescuentos.com/ofertas/monitor-gamer-oled-540-720-hz-1218532",
+  "titulo": "Liverpool: Monitor gamer oled 540-720 hz",
+  "link": "https://www.promodescuentos.com/ofertas/monitor-gamer-oled-540-720-hz-1218532?utm_source=rss&utm_medium=rss&utm_campaign=group-monitores&utm_content=monitor-gamer-oled-540-720-hz-1218532",
+  "tienda": "Liverpool",
+  "precio": "$14,956",
+  "temp": 340,
+  "publicada": "2026-12-12T17:38:06-06:00",
+  "categoria": "Monitor",
+  "emoji": "🖥️",
+  "prioridad": "normal",
+  "vencida": false,
+  "revisada": "2026-12-12T20:25:50.127042-06:00"
+ },
+ "https://www.promodescuentos.com/ofertas/monitor-27-pulgadas-144hz-xiaomi-ultra-slim-1218471": {
+  "id": "https://www.promodescuentos.com/ofertas/monitor-27-pulgadas-144hz-xiaomi-ultra-slim-1218471",
+  "titulo": "Amazon: Monitor 27 pulgadas 144hz Xiaomi ultra slim con INVEX ACCESS (aunque no sea primera compra descuentan 300)",
+  "link": "https://www.promodescuentos.com/ofertas/monitor-27-pulgadas-144hz-xiaomi-ultra-slim-1218471?utm_source=rss&utm_medium=rss&utm_campaign=group-monitores&utm_content=monitor-27-pulgadas-144hz-xiaomi-ultra-slim-1218471",
+  "tienda": "Amazon",
+  "precio": "$1,666",
+  "temp": 162,
+  "publicada": "2026-12-12T13:26:39-06:00",
+  "categoria": "Monitor",
+  "emoji": "🖥️",
+  "prioridad": "normal",
+  "vencida": false,
+  "revisada": "2026-12-12T20:25:50.127042-06:00"
+ },
+ "https://www.promodescuentos.com/ofertas/amazon-cargador-de-escritorio-ugreen-nexode-pro-300w-con-pantalla-inteligente-1218426": {
+  "id": "https://www.promodescuentos.com/ofertas/amazon-cargador-de-escritorio-ugreen-nexode-pro-300w-con-pantalla-inteligente-1218426",
+  "titulo": "Amazon: Cargador de Escritorio UGREEN Nexode Pro 300W (Con Pantalla Inteligente) | Pagando con KUESKI",
+  "link": "https://www.promodescuentos.com/ofertas/amazon-cargador-de-escritorio-ugreen-nexode-pro-300w-con-pantalla-inteligente-1218426?utm_source=rss&utm_medium=rss&utm_campaign=group-cargadores&utm_content=amazon-cargador-de-escritorio-ugreen-nexode-pro-300w-con-pantalla-inteligente-1218426",
+  "tienda": "Amazon",
+  "precio": "$2,479",
+  "temp": 1,
+  "publicada": "2026-12-12T10:54:30-06:00",
+  "categoria": "UGREEN",
+  "emoji": "🔌",
+  "prioridad": "normal",
+  "vencida": false,
+  "revisada": "2026-12-12T20:25:50.127042-06:00"
  }
 }
