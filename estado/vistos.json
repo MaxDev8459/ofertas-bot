@@ -1,12 +1,4 @@
 {
-"https://www.promodescuentos.com/ofertas/monitor-portatil-uperfect-qled-de-16-resolucion-25k-1212472": {
-"visto": "2026-11-22T11:55:32.256326-06:00",
-"alertado": true
-},
-"https://www.promodescuentos.com/ofertas/aliexpress-cargador-ugreen-65w-gan-carga-rapida-40-30-cargador-usb-c-para-iphone-17-16-15-pro-pd-30-1212559": {
-"visto": "2026-11-22T21:17:52.743227-06:00",
-"alertado": true
-},
 "https://www.promodescuentos.com/ofertas/ugreen-clipbuds-2-audifonos-inalambricos-de-oido-abierto-48h-dnn-1212648": {
 "visto": "2026-11-23T07:19:02.205922-06:00",
 "alertado": false
@@ -557,11 +549,11 @@
 },
 "https://www.promodescuentos.com/ofertas/laptop-gamer-asus-16-costco-puerto-vallarta-1218540": {
 "visto": "2026-12-12T20:25:50.127042-06:00",
-"alertado": false
+"alertado": true
 },
 "https://www.promodescuentos.com/ofertas/laptop-hp-victus-costco-puerto-vallarta-1218516": {
 "visto": "2026-12-12T20:25:50.127042-06:00",
-"alertado": false
+"alertado": true
 },
 "https://www.promodescuentos.com/ofertas/monitor-gamer-oled-540-720-hz-1218532": {
 "visto": "2026-12-12T20:25:50.127042-06:00",
@@ -597,6 +589,10 @@
 },
 "https://www.promodescuentos.com/ofertas/coppel-laptop-asus-vivobook-16-1218608": {
 "visto": "2026-12-13T10:18:28.732901-06:00",
+"alertado": true
+},
+"https://www.promodescuentos.com/ofertas/walmart-lap-top-hp-i58gb512gb-windows-11-1218676": {
+"visto": "2026-12-14T00:34:34.924276-06:00",
 "alertado": true
 }
 }
