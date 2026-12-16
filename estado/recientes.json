@@ -5,13 +5,13 @@
   "link": "https://www.promodescuentos.com/ofertas/opium-for-women-by-ysl-30-oz-90-ml-edt-spray-no-box-1219176?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=opium-for-women-by-ysl-30-oz-90-ml-edt-spray-no-box-1219176",
   "tienda": "Amazon",
   "precio": "$989",
-  "temp": 456,
+  "temp": 189,
   "publicada": "2026-12-15T13:53:35-06:00",
   "categoria": "Laptop",
   "emoji": "💻",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-15T16:16:24.030557-06:00"
+  "revisada": "2026-12-16T03:54:13.902444-06:00"
  },
  "https://www.promodescuentos.com/ofertas/costco-macbook-pro-14-m6-24gb-1tb-3654932gb-1tb-ssd-39949con-costco-banamex-msi-1219075": {
   "id": "https://www.promodescuentos.com/ofertas/costco-macbook-pro-14-m6-24gb-1tb-3654932gb-1tb-ssd-39949con-costco-banamex-msi-1219075",
@@ -19,13 +19,13 @@
   "link": "https://www.promodescuentos.com/ofertas/costco-macbook-pro-14-m6-24gb-1tb-3654932gb-1tb-ssd-39949con-costco-banamex-msi-1219075?utm_source=rss&utm_medium=rss&utm_campaign=group-laptops&utm_content=costco-macbook-pro-14-m6-24gb-1tb-3654932gb-1tb-ssd-39949con-costco-banamex-msi-1219075",
   "tienda": "Costco",
   "precio": "$36,549",
-  "temp": 583,
+  "temp": 405,
   "publicada": "2026-12-15T07:47:21-06:00",
   "categoria": "Laptop",
   "emoji": "💻",
   "prioridad": "normal",
-  "vencida": false,
-  "revisada": "2026-12-15T16:16:24.030557-06:00"
+  "vencida": true,
+  "revisada": "2026-12-16T03:54:13.902444-06:00"
  },
  "https://www.promodescuentos.com/ofertas/costco-macbook-air-13-m5-16gb-512gb-ssd-1219073": {
   "id": "https://www.promodescuentos.com/ofertas/costco-macbook-air-13-m5-16gb-512gb-ssd-1219073",
@@ -33,13 +33,13 @@
   "link": "https://www.promodescuentos.com/ofertas/costco-macbook-air-13-m5-16gb-512gb-ssd-1219073?utm_source=rss&utm_medium=rss&utm_campaign=group-laptops&utm_content=costco-macbook-air-13-m5-16gb-512gb-ssd-1219073",
   "tienda": "Costco",
   "precio": "$20,824",
-  "temp": 515,
+  "temp": 405,
   "publicada": "2026-12-15T07:21:02-06:00",
   "categoria": "Laptop",
   "emoji": "💻",
   "prioridad": "normal",
-  "vencida": false,
-  "revisada": "2026-12-15T16:16:24.030557-06:00"
+  "vencida": true,
+  "revisada": "2026-12-16T03:54:13.902444-06:00"
  },
  "https://www.promodescuentos.com/ofertas/mercadolibre-ssd-wd-sn3000-500gb-1219046": {
   "id": "https://www.promodescuentos.com/ofertas/mercadolibre-ssd-wd-sn3000-500gb-1219046",
@@ -61,12 +61,26 @@
   "link": "https://www.promodescuentos.com/ofertas/amazon-cargador-inalambrico-magnetico-2-en-1-ugreen-magflow-25w-qi22-iphone-airpods-incluye-cable-usb-cnegro-758-blanco-1218999?utm_source=rss&utm_medium=rss&utm_campaign=group-cargadores&utm_content=amazon-cargador-inalambrico-magnetico-2-en-1-ugreen-magflow-25w-qi22-iphone-airpods-incluye-cable-usb-cnegro-758-blanco-1218999",
   "tienda": "Amazon",
   "precio": "$759",
-  "temp": 335,
+  "temp": 350,
   "publicada": "2026-12-14T20:53:14-06:00",
   "categoria": "UGREEN",
   "emoji": "🔌",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-15T16:16:24.030557-06:00"
+  "revisada": "2026-12-16T03:54:13.902444-06:00"
+ },
+ "https://www.promodescuentos.com/ofertas/amazon-satechi-hub-y-soporte-para-mac-mini-con-compartimento-ssd-nvme-plata-1219282": {
+  "id": "https://www.promodescuentos.com/ofertas/amazon-satechi-hub-y-soporte-para-mac-mini-con-compartimento-ssd-nvme-plata-1219282",
+  "titulo": "Amazon: Satechi hub y soporte para Mac mini con compartimento SSD NVMe, plata",
+  "link": "https://www.promodescuentos.com/ofertas/amazon-satechi-hub-y-soporte-para-mac-mini-con-compartimento-ssd-nvme-plata-1219282?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=amazon-satechi-hub-y-soporte-para-mac-mini-con-compartimento-ssd-nvme-plata-1219282",
+  "tienda": "Amazon",
+  "precio": "$1,344",
+  "temp": 392,
+  "publicada": "2026-12-15T23:07:26-06:00",
+  "categoria": "SSD",
+  "emoji": "💾",
+  "prioridad": "normal",
+  "vencida": false,
+  "revisada": "2026-12-16T03:54:13.902444-06:00"
  }
 }
