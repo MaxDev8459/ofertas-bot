@@ -1,18 +1,4 @@
 {
- "https://www.promodescuentos.com/ofertas/amazon-satechi-hub-y-soporte-para-mac-mini-con-compartimento-ssd-nvme-plata-1219282": {
-  "id": "https://www.promodescuentos.com/ofertas/amazon-satechi-hub-y-soporte-para-mac-mini-con-compartimento-ssd-nvme-plata-1219282",
-  "titulo": "Amazon: Satechi hub y soporte para Mac mini con compartimento SSD NVMe, plata",
-  "link": "https://www.promodescuentos.com/ofertas/amazon-satechi-hub-y-soporte-para-mac-mini-con-compartimento-ssd-nvme-plata-1219282?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=amazon-satechi-hub-y-soporte-para-mac-mini-con-compartimento-ssd-nvme-plata-1219282",
-  "tienda": "Amazon",
-  "precio": "$1,344",
-  "temp": 406,
-  "publicada": "2026-12-15T23:07:26-06:00",
-  "categoria": "SSD",
-  "emoji": "💾",
-  "prioridad": "normal",
-  "vencida": false,
-  "revisada": "2026-12-17T19:50:07.288704-06:00"
- },
  "https://www.promodescuentos.com/ofertas/amazon-acer-predator-cestus-315-raton-para-juegos-con-sensor-pixart-dpi-ajustable-y-8-botones-incluyendo-burst-fire-1219407": {
   "id": "https://www.promodescuentos.com/ofertas/amazon-acer-predator-cestus-315-raton-para-juegos-con-sensor-pixart-dpi-ajustable-y-8-botones-incluyendo-burst-fire-1219407",
   "titulo": "AMAZON: Mouse acer Predator Cestus 315 - Ratón para Juegos con Sensor PixArt, dpi Ajustable y 8 Botones Incluyendo Burst Fire",
@@ -25,7 +11,7 @@
   "emoji": "💻",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-17T19:50:07.288704-06:00"
+  "revisada": "2026-12-18T01:24:42.597783-06:00"
  },
  "https://www.promodescuentos.com/ofertas/invictus-parfum-200ml-edp-1219376": {
   "id": "https://www.promodescuentos.com/ofertas/invictus-parfum-200ml-edp-1219376",
@@ -47,13 +33,13 @@
   "link": "https://www.promodescuentos.com/ofertas/costco-acer-monitor-kb2-27-full-hd-144hz-1219359?utm_source=rss&utm_medium=rss&utm_campaign=group-monitores&utm_content=costco-acer-monitor-kb2-27-full-hd-144hz-1219359",
   "tienda": "Costco",
   "precio": "$1,999",
-  "temp": 549,
+  "temp": 572,
   "publicada": "2026-12-16T09:14:54-06:00",
   "categoria": "Monitor",
   "emoji": "🖥️",
   "prioridad": "normal",
-  "vencida": false,
-  "revisada": "2026-12-17T19:50:07.288704-06:00"
+  "vencida": true,
+  "revisada": "2026-12-18T01:24:42.597783-06:00"
  },
  "https://www.promodescuentos.com/ofertas/ugreen-nas-dh2300-cupon-regalosmax-y-plusahorra-1219480": {
   "id": "https://www.promodescuentos.com/ofertas/ugreen-nas-dh2300-cupon-regalosmax-y-plusahorra-1219480",
@@ -81,7 +67,7 @@
   "emoji": "🖥️",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-17T19:50:07.288704-06:00"
+  "revisada": "2026-12-18T01:24:42.597783-06:00"
  },
  "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766": {
   "id": "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766",
@@ -89,12 +75,12 @@
   "link": "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766",
   "tienda": "",
   "precio": "",
-  "temp": 242,
+  "temp": 262,
   "publicada": "2026-12-17T17:34:15-06:00",
   "categoria": "Laptop",
   "emoji": "💻",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-17T19:50:07.288704-06:00"
+  "revisada": "2026-12-18T01:24:42.597783-06:00"
  }
 }
