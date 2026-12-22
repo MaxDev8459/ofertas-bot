@@ -405,7 +405,7 @@
 },
 "https://www.promodescuentos.com/ofertas/laptop-lenovo-ideapad-slim-3-153-touch-wuxga-intel-core-i5-24gb-ram-512-gb-ssd-mouse-audifonos-1220464": {
 "visto": "2026-12-21T17:27:45.740088-06:00",
-"alertado": false
+"alertado": true
 },
 "https://www.promodescuentos.com/ofertas/walmart-laptop-acer-aspire-lite-14-ci5-8512gb-1220490": {
 "visto": "2026-12-21T17:27:45.740088-06:00",
@@ -417,6 +417,10 @@
 },
 "https://www.promodescuentos.com/ofertas/macbook-air-en-26k-1220538": {
 "visto": "2026-12-21T22:01:33.021428-06:00",
-"alertado": false
+"alertado": true
+},
+"https://www.promodescuentos.com/ofertas/xl3-contra-la-gripe-y-tos-la-mas-vendida-del-momento-1220631": {
+"visto": "2026-12-22T05:51:32.154761-06:00",
+"alertado": true
 }
 }
