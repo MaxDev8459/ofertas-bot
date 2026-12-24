@@ -1,31 +1,17 @@
 {
- "https://www.promodescuentos.com/ofertas/playstation-castaway-para-ps5-o-ps4-o-3178-con-ps-un-homenaje-muy-marcado-a-the-legend-of-zelda-links-awakening-precio-con-iva-1220520": {
-  "id": "https://www.promodescuentos.com/ofertas/playstation-castaway-para-ps5-o-ps4-o-3178-con-ps-un-homenaje-muy-marcado-a-the-legend-of-zelda-links-awakening-precio-con-iva-1220520",
-  "titulo": "PlayStation: Castaway para PS5 o PS4 (o $31.78 con PS+) | Un homenaje muy marcado a The Legend of Zelda: Link's Awakening | Precio con IVA",
-  "link": "https://www.promodescuentos.com/ofertas/playstation-castaway-para-ps5-o-ps4-o-3178-con-ps-un-homenaje-muy-marcado-a-the-legend-of-zelda-links-awakening-precio-con-iva-1220520?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=playstation-castaway-para-ps5-o-ps4-o-3178-con-ps-un-homenaje-muy-marcado-a-the-legend-of-zelda-links-awakening-precio-con-iva-1220520",
-  "tienda": "PlayStation",
-  "precio": "$40",
-  "temp": 156,
-  "publicada": "2026-12-22T15:18:53-06:00",
-  "categoria": "Laptop",
-  "emoji": "💻",
-  "prioridad": "normal",
-  "vencida": false,
-  "revisada": "2026-12-24T10:53:28.628936-06:00"
- },
  "https://www.promodescuentos.com/ofertas/carcassonne-juego-de-mesa-muy-recomendado-en-su-version-movil-1220870": {
   "id": "https://www.promodescuentos.com/ofertas/carcassonne-juego-de-mesa-muy-recomendado-en-su-version-movil-1220870",
   "titulo": "Google Play: Carcassonne, juego de mesa muy recomendado en su version móvil",
   "link": "https://www.promodescuentos.com/ofertas/carcassonne-juego-de-mesa-muy-recomendado-en-su-version-movil-1220870?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=carcassonne-juego-de-mesa-muy-recomendado-en-su-version-movil-1220870",
   "tienda": "Google Play",
   "precio": "$27",
-  "temp": 101,
+  "temp": 65,
   "publicada": "2026-12-23T00:55:43-06:00",
   "categoria": "Laptop",
   "emoji": "💻",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-24T10:53:28.628936-06:00"
+  "revisada": "2026-12-24T15:42:03.169315-06:00"
  },
  "https://www.promodescuentos.com/ofertas/amazon-suavitel-momentos-magicos-abrazo-de-amor-48l-a-76-leer-descripcion-1220949": {
   "id": "https://www.promodescuentos.com/ofertas/amazon-suavitel-momentos-magicos-abrazo-de-amor-48l-a-76-leer-descripcion-1220949",
@@ -33,13 +19,13 @@
   "link": "https://www.promodescuentos.com/ofertas/amazon-suavitel-momentos-magicos-abrazo-de-amor-48l-a-76-leer-descripcion-1220949?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=amazon-suavitel-momentos-magicos-abrazo-de-amor-48l-a-76-leer-descripcion-1220949",
   "tienda": "Amazon",
   "precio": "$76",
-  "temp": 166,
+  "temp": 175,
   "publicada": "2026-12-23T10:57:53-06:00",
   "categoria": "Laptop",
   "emoji": "💻",
   "prioridad": "normal",
-  "vencida": false,
-  "revisada": "2026-12-24T10:53:28.628936-06:00"
+  "vencida": true,
+  "revisada": "2026-12-24T15:42:03.169315-06:00"
  },
  "https://www.promodescuentos.com/ofertas/amazon-invictus-edt-100ml-1220929": {
   "id": "https://www.promodescuentos.com/ofertas/amazon-invictus-edt-100ml-1220929",
@@ -67,6 +53,20 @@
   "emoji": "💻",
   "prioridad": "normal",
   "vencida": false,
-  "revisada": "2026-12-24T10:53:28.628936-06:00"
+  "revisada": "2026-12-24T15:42:03.169315-06:00"
+ },
+ "https://www.promodescuentos.com/ofertas/walmart-portatil-hp-omen-slim-16-rtx-5070-8-gb-1-tb-ssd-240-hz-1221140": {
+  "id": "https://www.promodescuentos.com/ofertas/walmart-portatil-hp-omen-slim-16-rtx-5070-8-gb-1-tb-ssd-240-hz-1221140",
+  "titulo": "Walmart: Laptop HP OMEN Slim 16 RTX 5070 8 GB 1 TB SSD 240 Hz",
+  "link": "https://www.promodescuentos.com/ofertas/walmart-portatil-hp-omen-slim-16-rtx-5070-8-gb-1-tb-ssd-240-hz-1221140?utm_source=rss&utm_medium=rss&utm_campaign=group-laptops&utm_content=walmart-portatil-hp-omen-slim-16-rtx-5070-8-gb-1-tb-ssd-240-hz-1221140",
+  "tienda": "Walmart",
+  "precio": "$13,029",
+  "temp": 1255,
+  "publicada": "2026-12-24T10:52:28-06:00",
+  "categoria": "Laptop",
+  "emoji": "💻",
+  "prioridad": "normal",
+  "vencida": true,
+  "revisada": "2026-12-24T15:42:03.169315-06:00"
  }
 }
