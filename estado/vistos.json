@@ -1,24 +1,4 @@
 {
-"https://www.promodescuentos.com/ofertas/ssd-1tb-nvme4-a-mil-pesitos-1217104": {
-"visto": "2026-12-07T18:51:32.153203-06:00",
-"alertado": false
-},
-"https://www.promodescuentos.com/ofertas/amazon-lg-monitor-27ms500-b-ips-full-hd-1920-x-1080-27-refresh-rate-100-hz-1217044": {
-"visto": "2026-12-07T18:51:32.153203-06:00",
-"alertado": false
-},
-"https://www.promodescuentos.com/ofertas/amazon-ugreen-nexode-100w-cargador-usb-tipo-c-gan-con-4-puertos-1203307": {
-"visto": "2026-12-07T18:51:32.153203-06:00",
-"alertado": true
-},
-"https://www.promodescuentos.com/ofertas/amazon-ugreen-nexode-pro-100w-gan-de-4-puertos-con-pantalla-inteligente-y-carga-rapida-1217202": {
-"visto": "2026-12-08T05:24:09.013251-06:00",
-"alertado": false
-},
-"https://www.promodescuentos.com/ofertas/amazon-ugreen-nexode-pro-160w-gan-de-5-puertos-con-pantalla-inteligente-pd-31-1217201": {
-"visto": "2026-12-08T05:24:09.013251-06:00",
-"alertado": true
-},
 "https://www.promodescuentos.com/ofertas/adaptador-hub-ugreen-de-7-puertos-a-solo-400-1217354": {
 "visto": "2026-12-08T16:29:43.646252-06:00",
 "alertado": false
@@ -377,7 +357,7 @@
 },
 "https://www.promodescuentos.com/ofertas/asus-tuf-f16-con-procesador-intel-core-i5-1221785": {
 "visto": "2026-12-28T15:13:28.352618-06:00",
-"alertado": false
+"alertado": true
 },
 "https://www.promodescuentos.com/ofertas/macbook-pro-m6-32gb-1221776": {
 "visto": "2026-12-28T15:13:28.352618-06:00",
@@ -385,10 +365,14 @@
 },
 "https://www.promodescuentos.com/ofertas/laptop-asus-tuf-gaming-a15-1221750": {
 "visto": "2026-12-28T15:13:28.352618-06:00",
-"alertado": false
+"alertado": true
 },
 "https://www.promodescuentos.com/ofertas/costco-macbook-pro-14-m6-24gb-1tb-ssd-1221748": {
 "visto": "2026-12-28T15:13:28.352618-06:00",
+"alertado": false
+},
+"https://www.promodescuentos.com/ofertas/laptop-asus-tuf-gaming-a15-1221929": {
+"visto": "2026-12-29T05:46:50.404653-06:00",
 "alertado": false
 }
 }
